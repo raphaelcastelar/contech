@@ -1,3 +1,3 @@
-# Sistema Inovar — site institucional
+# Contech — site institucional
 
 Página estática publicada no GitHub Pages.
